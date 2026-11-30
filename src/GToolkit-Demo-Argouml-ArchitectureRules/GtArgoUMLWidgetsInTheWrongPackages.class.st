@@ -14,7 +14,7 @@ GtArgoUMLWidgetsInTheWrongPackages >> issues [
 	| allWidgetClasses |
 	allWidgetClasses := self model allModelClasses select: [ :aClass |
  		aClass superclassHierarchyGroup anySatisfy: [ :aSuperclass |
-			aSuperclass mooseName = 'java::awt::Component' ] ].
+			aSuperclass mooseName sameContentAs: 'java::awt::Component' ] ].
 	^ allWidgetClasses reject: [ :aClass ||containerName|
 		containerName := aClass container mooseName.
 		(containerName includesSubstring: '::ui::') or: [
