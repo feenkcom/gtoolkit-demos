@@ -135,7 +135,7 @@ GtAnalyzingJavaSystemsShow >> extractGraphicalComponentsFrom: model [
 	| graphicalComponents |
 	graphicalComponents := model allModelClasses select: [ :aClass |
 		aClass superclassHierarchyGroup anySatisfy: [ :aSuperclass |
-			aSuperclass mooseName = 'java::awt::Component' ] ]
+			aSuperclass mooseName sameContentAs: 'java::awt::Component' ] ]
 ]
 
 { #category : #'code examples' }
@@ -518,7 +518,7 @@ GtAnalyzingJavaSystemsShow >> visualizeXMLFileTargets: interestingDirectories [
 	view nodes 
 		stencil: [ :each | 
 			BrLabel new
-				text: (each attributeAt: #name);
+				text: (each attributeAt: 'name');
 				aptitude: BrGlamorousLabelAptitude ];
 		with: tags.
 	view edges 

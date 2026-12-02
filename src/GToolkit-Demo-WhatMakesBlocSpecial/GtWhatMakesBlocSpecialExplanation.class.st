@@ -1,6 +1,6 @@
 "
 1. What makes Bloc special 
-The Glamorous Toolkit is based on the {{gtClass:BaselineOfSparta}} / {{gtClass:BaselineOfBloc}} /{{gtClass:BaselineOfBrick}} graphical stack. This stack has a few properties that make it distinct:
+The Glamorous Toolkit is based on the {{gtClass:BaselineOfBloc}} /{{gtClass:BaselineOfBrick}} graphical stack. This stack has a few properties that make it distinct:
 - it relies on one rendering tree at all times.
 - it features a moldable and scalable text editor, made out of regular Bloc elements. 
 - graph layouts are regular layouts. The implication here is that any element can be part of a graph-based visualization.
