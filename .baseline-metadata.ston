@@ -1,12 +1,12 @@
 {
 	"repositories" : {
-		"github://feenkcom/gtoolkit-utility/src" : "v0.9.80",
-		"github://feenkcom/Bloc/src" : "v0.9.150",
-		"github://feenkcom/gt4graphql/src" : "v0.7.499",
+		"github://feenkcom/gtoolkit-utility/src" : "v0.9.81",
+		"github://feenkcom/Bloc/src" : "v0.9.151",
+		"github://feenkcom/gt4graphql/src" : "v0.7.500",
 		"github://feenkcom/gtoolkit-constrainer/src" : "v0.8.22",
 		"github://feenkcom/gt4petitparser2/src" : "v0.8.68",
-		"github://feenkcom/gtoolkit-presenter/src" : "v0.9.393",
-		"github://feenkcom/Brick/src" : "v0.9.210",
-		"github://feenkcom/gt4smacc/src" : "v0.9.291"
+		"github://feenkcom/gtoolkit-presenter/src" : "v0.9.394",
+		"github://feenkcom/Brick/src" : "v0.9.211",
+		"github://feenkcom/gt4smacc/src" : "v0.9.292"
 	}
 }
