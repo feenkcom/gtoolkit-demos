@@ -54,17 +54,7 @@ We take as a base example the first element from the above scene. Inspecting the
 
 {{gtExample:GtWhatMakesBlocSpecialExplanation>>#firstChildOfHierarchyElementsWithEdges|codeExpanded=false|previewExpanded|previewHeight=300}}
 
-A simple view is the one that previews the metrics of the element:
-
-{{gtExample:GtWhatMakesBlocSpecialExplanation>>#firstChildOfHierarchyElementsWithEdges|previewShow=#gtMetricsFor:|noCode|previewHeight=180}}
-
-This is a view that is common in webbrowser inspectors. But, let's investigate a few more. 
-
-Complicated scenes with deep nesting can pose problems when it comes to understanding how layouts work. For example, every layout needs to measure. The measurement view shows the order of which layouts associated with which elements have measured the current element. In our case, we have 4 such measurements, the last one being from our text element, while the other ones come from the parent elements.
-
-{{gtExample:GtWhatMakesBlocSpecialExplanation>>#firstChildOfHierarchyElementsWithEdges|previewShow=#gtMeasurementChainFor:|noCode|previewHeight=150}}
-
-Similarly, the resizers view shows how the current and parent elements specify the resizing strategies. In our case, the text element has `fitContent` while all parents have `matchParent`. This is highly useful when reasoning about why an element might not appear properly in a scene.
+Complicated scenes with deep nesting can pose problems when it comes to understanding how layouts work. For example, the resizers view shows how the current and parent elements specify the resizing strategies. In our case, the text element has `fitContent` while all parents have `matchParent`. This is highly useful when reasoning about why an element might not appear properly in a scene.
 
 {{gtExample:GtWhatMakesBlocSpecialExplanation>>#firstChildOfHierarchyElementsWithEdges|previewShow=#gtResizersFor:|noCode|previewHeight=150}}
 
