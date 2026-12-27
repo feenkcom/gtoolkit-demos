@@ -9,7 +9,7 @@ Contacts are then instances of {{gtClass:GtABContact}}. They can have several pr
 {{gtExample:GtABAddressBookExample>>#janeDoeContact}}
 
 This contact will be dispayed then in the user interface as follows:
-{{gtExample:GtABAddressBookExample>>#johnDoeContact|previewShow=#gtViewPreviewOn:|noCode}}
+{{gtExample:GtABAddressBookExample>>#johnDoeContact|previewShow=#gtViewContactDetailsOn:|noCode}}
 
 Contacts can be added using the {{gtMethod:GtABAddressBook>>#addContact:}}
 {{gtExample:GtABAddressBookExample>>#myContactsAddressBook}}
